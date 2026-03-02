@@ -1,0 +1,27 @@
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+.heading {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+.subheading {
+  font-size: 18px;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.description {
+  font-size: 16px;
+  color: var(--color-text-light);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+@media (max-width: 768px) {
+  .section { padding: 50px 20px; }
+  .heading { font-size: 28px; }
+}
